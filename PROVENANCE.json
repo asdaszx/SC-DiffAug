@@ -1,0 +1,10 @@
+{
+  "upstream_repository": "https://github.com/asdaszx/sc-diffaug-reproduction",
+  "upstream_commit": "54ba35b0cbf96e92a96a109380356a250bb43e99",
+  "package_version": "0.3.1",
+  "purpose": "Implementation and experiment tools for SC-DiffAug",
+  "historical_paper_results_verified": false,
+  "private_dataset_included": false,
+  "trained_paper_weights_included": false,
+  "new_implementation_is_original_experimental_code": false
+}

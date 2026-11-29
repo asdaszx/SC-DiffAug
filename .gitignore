@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+/examples/
+runs/
+*.log
+*.pt
+*.pth
+reports/
+audit/
+releases/
+data/
+*_private_mapping.json
+.DS_Store
+
